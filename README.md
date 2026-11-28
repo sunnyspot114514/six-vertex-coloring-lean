@@ -56,9 +56,11 @@ The [count65 workflow](.github/workflows/a245211-count65.yml) separately checks 
 
 The [exact submission and merge timeline](A245211/count65/TIMELINE.md) documents the timestamps and file identity. An automated “Not merged” comment was posted 11 seconds after the actual merge and conflicts with the GitHub merge record.
 
-### Further computation: the 69-prime-factor case
+### Verified extension: the 69-prime-factor case
 
-The [count69 audit](A245211/count69/README.zh-CN.md) independently reproduces dot's proposed modular exclusion: **28,428 → 3,547 → 14 → 0** after the modulo-5 projection and subsequent modulo-7, 11, and 13 checks. A smaller certificate uses moduli 3, 5, 7, and 11, leaving only **138** full position assignments before the last two checks. The [standalone Python checker](A245211/count69/audit_count69.py) and [report](A245211/count69/audit_count69.json) are published for reproduction. **This 69-factor result has not yet passed Lean verification.** It concerns one case of the remaining `R2.H3.R1.H2`, without a size bound on the integer; it does not resolve that whole subgoal or the conjecture.
+The [count69 result](A245211/count69/README.md) now has a complete Lean proof: **every squarefree integer with exactly 69 distinct prime factors satisfies a(n) ≠ n, with no upper bound on n**. The exact proof and its reduction both received `accepted` in [run 46168864075](https://github.com/sunnyspot114514/six-vertex-coloring-lean/actions/runs/46168864075); the H1 verdict was logged at **2026-11-28 17:11:23 UTC** (29 November, 01:11:23 Beijing time), with only `propext`, `Classical.choice`, and `Quot.sound`. The short certificate uses moduli 3, 5, 7 and 11, reducing 138 full position assignments to 4 and then 0.
+
+This extends dot's 69-factor direction, whose modulo-5, 7, 11, 13 route was independently reproduced as **28,428 → 3,547 → 14 → 0** in the [Python audit](A245211/count69/audit_count69.py). [The exact Lean source](A245211/count69/proofs/OeisA245211.conjecture.R2.H3.R1.H2.R1.H1.lean) and [original verification artifacts](A245211/count69/verification/) are published. Parent reduction [PR #36556](https://github.com/lefttosolve2/open-math-agents/pull/36556) has passed the upstream check and awaits merge; its H1 proof is verified and ready for the next submission. The remaining odd, non-prime-power factor counts start at **75**; the full conjecture remains open in this work.
 
 ### Earlier H2 result: independent implementation, with prior work credited
 

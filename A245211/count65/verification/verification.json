@@ -10,7 +10,7 @@
   "lean_version": "4.33.1",
   "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
   "checker_sha256": "5be840486aef09c208837ce1fb447a4a0039eb55175774cdd7dab81fa34d4ab0",
-  "linter_sha256": "6d83353f7a6105010571cfec7a7cc33727becc1df9151c86efb848a2ea3844b4",
+  "linter_sha256": "0bb0ee4532ce85e1549f192d048623ccf562af545a140f5f517b61c5444f93f3",
   "checker_modified": false,
   "per_file_timeout_seconds": 1800,
   "allowed_axioms": [
@@ -107,9 +107,22 @@
       "bot_comment_url": "https://github.com/lefttosolve2/open-math-agents/pull/31022#issuecomment-7242399240",
       "comment_seconds_after_merge": 11,
       "finding": "The later Not merged comment contradicts the actual PR merge event and merge commit. The merge adds the exact submitted proof blob.",
-      "internal_bot_cause_established": false
+      "internal_bot_cause_established": false,
+      "public_clarification_url": "https://github.com/lefttosolve2/open-math-agents/pull/31022#issuecomment-7242704419",
+      "public_clarification_created_at": "2026-11-28T17:02:15Z"
     }
   },
   "prior_coverage_checked_upstream_tree": "f9f4d2ee7b118f62d260932b88a220dfd71bb3f1",
-  "no_claim_of_first_mathematical_discovery": true
+  "no_claim_of_first_mathematical_discovery": true,
+  "metadata_corrections": [
+    {
+      "field": "linter_sha256",
+      "previous_value": "6d83353f7a6105010571cfec7a7cc33727becc1df9151c86efb848a2ea3844b4",
+      "correct_value": "0bb0ee4532ce85e1549f192d048623ccf562af545a140f5f517b61c5444f93f3",
+      "reason": "Corrected the summary to match the original count-65 CI artifact manifest and the raw bytes of pinned tools/lint.py. Proof and checker hashes are unchanged.",
+      "evidence": "original-ci-source-sha256.json",
+      "original_artifact_id": 15231500597,
+      "original_artifact_zip_sha256": "0263e39713857589f998415a08af972f7cc40bb8f454fc8ec6c82c3e695f6239"
+    }
+  ]
 }

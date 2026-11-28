@@ -1,0 +1,26 @@
+{
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "open_math_agents_commit": "d4827fcc0af9b8327e56e1eb335394e1cf6514c6",
+  "reassembled_h1_byte_identical": true,
+  "upstream_verifier_unmodified": true,
+  "sha256": {
+    "reductions/OeisA245211.conjecture.R2.lean": "38c7f349fc0d9593f53f9ba8c82b9d7d99d3ba6c37c0a96a4d8ddbfde116917a",
+    "reductions/OeisA245211.conjecture.R2.H3.R1.lean": "bb3e7240b8401c8aafda54b7bc4e1acbb1f96afb0a1ed9b58b3b0e927a9bf1d7",
+    "reductions/OeisA245211.conjecture.R2.H3.R1.H2.R1.lean": "f604a6f8e3c50212d9e9ceac188613018cc03737a8f9f7af30bb205eb32b91f5",
+    "proofs/OeisA245211.conjecture.R2.H3.R1.H2.R1.H1.lean": "5d4dd926cdd80c339af4dc7fc3c70475e997bb600592a3d420b21611154be7f5",
+    "tools/check.sh": "5be840486aef09c208837ce1fb447a4a0039eb55175774cdd7dab81fa34d4ab0",
+    "tools/lint.py": "0bb0ee4532ce85e1549f192d048623ccf562af545a140f5f517b61c5444f93f3"
+  },
+  "local_sha256": {
+    "A245211/Core.lean": "7bf213677b7f644b870d40999f9740ad9016c6b31b70b45c07ba3b84bd8731ab",
+    "A245211/Cycle.lean": "c2f261d9820e0ab4557020f91cad97d504773a44af25a5e9e406e1f6e26755be",
+    "A245211/TokenAllocation.lean": "12bbdbcc03baaa5c68bba495be6fe862f79bce23451c74493ff55a3033085882",
+    "A245211/Checker.lean": "254a32213eecd1ba9255e6dba42d7ffcede0be704529fc1c875fca598628ff4d",
+    "A245211/Projection.lean": "2e919d6a0da11e4fc66f5b44cfe9ff80daa6886ae72f86057cba9aaaa78adfff",
+    "A245211/count69/Finite69.lean": "0aed74e0014876f0bdd00d2d7b5f6a06076101b2ae690139904f110d62e93cf9",
+    "A245211/count69/Count69Main.lean": "66e63c62555eb076ec757c699c7cd65dd9a2f0dff231a53cedc72630635b959b",
+    "A245211/count69/assemble_count69.py": "d08efe10acc11dc02ad015fda986b8e079ee6b1f851a16a48cc82deec85bd020",
+    "A245211/count69/check69_certificate.py": "82ae96bff27079c1fe97829d5ff9e248db0eae4e679233caddd040f6853b7bf8",
+    "A245211/assemble.py": "7cafe3f195436feebf081ff95ee421436532a4f489a4acbb1d219ce294f1292e"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "result": "accepted",
+  "repository": "sunnyspot114514/six-vertex-coloring-lean",
+  "source_commit": "208c47fda240af2659e548572dd53886d69f3827",
+  "workflow_run": 46168864075,
+  "workflow_job": 141052470835,
+  "workflow_url": "https://github.com/sunnyspot114514/six-vertex-coloring-lean/actions/runs/46168864075",
+  "workflow_created_at": "2026-11-28T17:08:19Z",
+  "workflow_completed_at": "2026-11-28T17:11:28Z",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "open_math_agents_commit": "d4827fcc0af9b8327e56e1eb335394e1cf6514c6",
+  "lean_version": "4.33.1",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "checker_sha256": "5be840486aef09c208837ce1fb447a4a0039eb55175774cdd7dab81fa34d4ab0",
+  "linter_sha256": "0bb0ee4532ce85e1549f192d048623ccf562af545a140f5f517b61c5444f93f3",
+  "checker_modified": false,
+  "per_file_timeout_seconds": 1800,
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": {
+    "squarefree": true,
+    "prime_factor_count": 69,
+    "upper_bound_on_n": null,
+    "conclusion": "OeisA245211.a n ≠ n"
+  },
+  "reduction": {
+    "path": "A245211/count69/reductions/OeisA245211.conjecture.R2.H3.R1.H2.R1.lean",
+    "bytes": 1413,
+    "sha256": "f604a6f8e3c50212d9e9ceac188613018cc03737a8f9f7af30bb205eb32b91f5",
+    "git_blob": "66162bd30ab17e9be11f098a6e73d970391315ca",
+    "result": "accepted",
+    "verdict_logged_at": "2026-11-28T17:10:47.7193216Z",
+    "evidence": "reduction-verdict.json",
+    "observed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "proof": {
+    "path": "A245211/count69/proofs/OeisA245211.conjecture.R2.H3.R1.H2.R1.H1.lean",
+    "bytes": 53565,
+    "sha256": "5d4dd926cdd80c339af4dc7fc3c70475e997bb600592a3d420b21611154be7f5",
+    "git_blob": "739e4e979ac07ec3d213e494ff1eb6cd16cee7a3",
+    "result": "accepted",
+    "verdict_logged_at": "2026-11-28T17:11:23.6258135Z",
+    "evidence": "h1-verdict.json",
+    "observed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "reassembled_byte_identical": true
+  },
+  "artifact": {
+    "id": 15273335793,
+    "name": "a245211-count69-46168864075-1",
+    "url": "https://github.com/sunnyspot114514/six-vertex-coloring-lean/actions/runs/46168864075/artifacts/15273335793",
+    "zip_sha256": "63aa57ed41f0c01384a4b38459193e1ad7b88b845ec403fcb3bf191af472c15b",
+    "digest_verified": true,
+    "original_files_preserved": [
+      "arithmetic-check.txt",
+      "h1-lint.json",
+      "h1-verdict.json",
+      "reduction-lint.json",
+      "reduction-verdict.json",
+      "source-sha256.json"
+    ]
+  },
+  "upstream_submission": {
+    "repository": "lefttosolve2/open-math-agents",
+    "status": "parent_check_accepted_waiting_for_merge",
+    "reduction": {
+      "pull_request": 36556,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/36556",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-28T17:05:50Z",
+      "head_sha": "8e63f49eb9f9116ff40d1b3e71d640c644066d79",
+      "workflow_run": 46168745540,
+      "workflow_job": 141052108011,
+      "result": "accepted",
+      "verdict_logged_at": "2026-11-28T17:10:11.7985164Z"
+    },
+    "proof": {
+      "created": false,
+      "status": "verified_waiting_for_parent_reduction_to_merge"
+    }
+  },
+  "remaining_subgoal": "Squarefree n with odd, non-prime-power prime-factor count at least 75.",
+  "attribution": {
+    "direction_and_original_modular_route": "dot's reported 69-factor computation modulo 5, 7, 11, 13",
+    "independent_work": "Independent reproduction, shorter 3, 5, 7, 11 certificate, and Lean formalization assisted by ChatGPT",
+    "shared_framework": "Accepted count-65 proof #31022, public R2 lemmas #6390; related cycle reasoning #7273",
+    "no_claim_of_first_mathematical_discovery": true
+  },
+  "provenance": "Original CI artifact ZIP downloaded and SHA-256 verified; all six files preserved byte-for-byte. Verdict timestamps also extracted from the GitHub Actions job log."
+}
+
