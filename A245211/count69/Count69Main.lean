@@ -9,7 +9,7 @@ This reuses the existing prime-cycle, token-allocation and modular-checker
 soundness theorems. Modulo 3 and 5 leave two position patterns, hence only
 138 possibilities for the fifth token; modulo 7 and 11 exclude all of them.
 
-Draft: this file has not yet been compiled in a Lean environment.
+Verification status and reproducibility records are documented in count69/README.md.
 -/
 
 namespace A245211New
@@ -37,7 +37,7 @@ private theorem prime168749965921 : Nat.Prime 168749965921 := by
         Nat.prime_dvd_prime_iff_eq hq (by norm_num : Nat.Prime 23),
         Nat.prime_dvd_prime_iff_eq hq hsmall, or_self, or_assoc] using hdiv
     rcases hcases with rfl | rfl | rfl | rfl | rfl <;>
-      reduce_mod_char <;> norm_num
+      reduce_mod_char <;> decide +kernel
 
 theorem no_fixed_count69 {n : Nat} (hs : Squarefree n)
     (hr : n.primeFactors.card = 69) : OeisA245211.a n ≠ n := by

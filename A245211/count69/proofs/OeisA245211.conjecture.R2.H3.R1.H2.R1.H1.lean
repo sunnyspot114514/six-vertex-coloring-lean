@@ -1117,7 +1117,7 @@ The two occurrences of 3 are distinct tokens. The first is at position zero;
 the other four positions may coincide. Every finite implication is proved by
 Lean's kernel, including the completeness of the three modulo-3 cases.
 
-Draft: this file has not yet been compiled in a Lean environment.
+Verification status and reproducibility records are documented in count69/README.md.
 -/
 
 namespace A245211New
@@ -1202,7 +1202,7 @@ This reuses the existing prime-cycle, token-allocation and modular-checker
 soundness theorems. Modulo 3 and 5 leave two position patterns, hence only
 138 possibilities for the fifth token; modulo 7 and 11 exclude all of them.
 
-Draft: this file has not yet been compiled in a Lean environment.
+Verification status and reproducibility records are documented in count69/README.md.
 -/
 
 namespace A245211New
@@ -1229,7 +1229,7 @@ private theorem prime168749965921 : Nat.Prime 168749965921 := by
         Nat.prime_dvd_prime_iff_eq hq (by norm_num : Nat.Prime 23),
         Nat.prime_dvd_prime_iff_eq hq hsmall, or_self, or_assoc] using hdiv
     rcases hcases with rfl | rfl | rfl | rfl | rfl <;>
-      reduce_mod_char <;> norm_num
+      reduce_mod_char <;> decide +kernel
 
 set_option maxRecDepth 1000000 in
 set_option maxHeartbeats 0 in

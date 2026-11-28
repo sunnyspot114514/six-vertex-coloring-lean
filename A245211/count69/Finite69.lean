@@ -7,7 +7,7 @@ The two occurrences of 3 are distinct tokens. The first is at position zero;
 the other four positions may coincide. Every finite implication is proved by
 Lean's kernel, including the completeness of the three modulo-3 cases.
 
-Draft: this file has not yet been compiled in a Lean environment.
+Verification status and reproducibility records are documented in count69/README.md.
 -/
 
 namespace A245211New
