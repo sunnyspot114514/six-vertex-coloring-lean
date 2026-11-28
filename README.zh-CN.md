@@ -50,7 +50,9 @@ $$
 
 [count65 工作流](.github/workflows/a245211-count65.yml)使用未经修改的上游检查器，分别检查归约与 H1，保留每份提交的时间限制和公理审计，并保存 verdict 与源码哈希。[H2 工作流](.github/workflows/a245211.yml)独立运行。
 
-**归约 [PR #19267](https://github.com/lefttosolve2/open-math-agents/pull/19267) 已于 2026-11-28 北京时间 17:33:03 合并；65 因子的完整 H1 证明已于同日 21:37:38 提交为 [PR #31022](https://github.com/lefttosolve2/open-math-agents/pull/31022)。** 证明 PR 当前开放、尚未合并；[上游 CI](https://github.com/lefttosolve2/open-math-agents/actions/runs/46150555837) 已于北京时间 **21:40** 成功完成，返回 **`accepted`**，公理审计仅包含 `propext`、`Classical.choice`、`Quot.sound`。上游仓库已迁移至 `lefttosolve2/open-math-agents`；上方独立验证记录仍保留当时实际使用的源码版本。
+**归约 [PR #19267](https://github.com/lefttosolve2/open-math-agents/pull/19267) 已于 2026-11-28 北京时间 17:33:03 合并；65 因子的完整 H1 证明于同日 21:37:38 提交为 [PR #31022](https://github.com/lefttosolve2/open-math-agents/pull/31022)，并于 11 月 29 日 00:38:21 实际合并。** 父归约和完整证明均已进入上游；[上游 CI](https://github.com/lefttosolve2/open-math-agents/actions/runs/46150555837) 已于北京时间 **2026-11-28 21:40** 成功完成，返回 **`accepted`**，公理审计仅包含 `propext`、`Classical.choice`、`Quot.sound`。上游仓库已迁移至 `lefttosolve2/open-math-agents`；上方独立验证记录仍保留当时实际使用的源码版本。
+
+[精确投稿与合并时间线](A245211/count65/TIMELINE.md)列出了全部时间点和文件身份。机器人声称“Not merged”的评论发生在实际合并之后 11 秒，其结论与 GitHub 合并记录不符。
 
 ### 进一步计算：69 因子情形
 
@@ -116,5 +118,6 @@ lake env lean Check.lean
 ## 范围
 
 这是一条明确、有限的图论引理及其可复现证明。**它不等于解决 Erdős #151，也不等于解决其 `cliqueFree_four` 变体或该拆分的其他假设。** 人类可读证明使用五边形结构；Lean 实现通过计算验证对应的有限图性质。
+
 
 

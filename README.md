@@ -52,7 +52,9 @@ The original upstream checker returned **`accepted` for all three submissions**:
 
 The [count65 workflow](.github/workflows/a245211-count65.yml) separately checks the reduction and H1 using the unmodified upstream checker. It preserves the per-submission time limit and axiom audit, and saves the verdicts and source hashes. The [H2 workflow](.github/workflows/a245211.yml) is separate.
 
-**The reduction [PR #19267](https://github.com/lefttosolve2/open-math-agents/pull/19267) merged on 28 November 2026 at 09:33:03 UTC. The complete 65-factor H1 proof has now been submitted as [PR #31022](https://github.com/lefttosolve2/open-math-agents/pull/31022), created at 13:37:38 UTC the same day.** The proof PR is open and unmerged; its [upstream CI run](https://github.com/lefttosolve2/open-math-agents/actions/runs/46150555837) completed successfully at 13:40 UTC and returned **`accepted`**, with only `propext`, `Classical.choice`, and `Quot.sound` in the axiom audit. The upstream repository has moved to `lefttosolve2/open-math-agents`; the independent verification records above retain their original source versions.
+**The reduction [PR #19267](https://github.com/lefttosolve2/open-math-agents/pull/19267) merged on 28 November 2026 at 09:33:03 UTC. The complete 65-factor H1 proof, [PR #31022](https://github.com/lefttosolve2/open-math-agents/pull/31022), was submitted at 13:37:38 UTC and merged at 16:38:21 UTC the same day (29 November, 00:38:21 Beijing time).** Both the parent reduction and the complete proof are now merged; its [upstream CI run](https://github.com/lefttosolve2/open-math-agents/actions/runs/46150555837) completed successfully on 28 November at 13:40 UTC and returned **`accepted`**, with only `propext`, `Classical.choice`, and `Quot.sound` in the axiom audit. The upstream repository has moved to `lefttosolve2/open-math-agents`; the independent verification records above retain their original source versions.
+
+The [exact submission and merge timeline](A245211/count65/TIMELINE.md) documents the timestamps and file identity. An automated “Not merged” comment was posted 11 seconds after the actual merge and conflicts with the GitHub merge record.
 
 ### Further computation: the 69-prime-factor case
 
@@ -132,6 +134,7 @@ Prepared for **sunnyspot114514** with assistance from **ChatGPT**.
 ### Scope
 
 This is a small, fully specified graph lemma and a reproducibility exercise. **It does not solve Erdős Problem 151**, its general `cliqueFree_four` variant, or the other hypotheses in the upstream reduction. Its human proof uses the five-cycle structure; the Lean implementation verifies the corresponding finite graph property computationally.
+
 
 
 

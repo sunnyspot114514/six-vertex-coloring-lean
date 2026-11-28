@@ -55,7 +55,7 @@
   "provenance": "Verdict JSON objects extracted from the GitHub Actions job log; the workflow also uploads its original verdicts, lints, and SHA-256 manifest.",
   "upstream_submission": {
     "created": true,
-    "merged": false,
+    "merged": true,
     "required_order": [
       "Submit the H3.R1 reduction.",
       "After that reduction is merged, submit the H3.R1.H1 proof."
@@ -74,11 +74,11 @@
       "created": true,
       "pull_request": 31022,
       "url": "https://github.com/lefttosolve2/open-math-agents/pull/31022",
-      "status": "open",
-      "state": "open",
+      "status": "merged",
+      "state": "closed",
       "created_at": "2026-11-28T13:37:38Z",
       "head_sha": "61809ae4dbc3b232588c4c53351efb54542ffe1d",
-      "merged": false,
+      "merged": true,
       "workflow_run": 46150555837,
       "workflow_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46150555837",
       "workflow_status": "completed",
@@ -91,11 +91,24 @@
         "propext",
         "Classical.choice",
         "Quot.sound"
-      ]
+      ],
+      "merged_at": "2026-11-28T16:38:21Z",
+      "merge_commit_sha": "5d3d5717c28f8e633e5b5cbb7fdef1c302d2eb08",
+      "merged_git_blob": "abf4d85e76d0f9bdff043b1a714beddb000bd650",
+      "merged_file_matches_verified_source": true
     },
-    "status": "parent_merged_proof_submitted",
+    "status": "parent_and_proof_merged",
     "repository": "lefttosolve2/open-math-agents",
-    "previous_repository": "GuillaumeBAUD-coder/open-math-agents"
+    "previous_repository": "GuillaumeBAUD-coder/open-math-agents",
+    "timeline_clarification": {
+      "evidence": "../TIMELINE.md",
+      "pr_merge_event": "2026-11-28T16:38:21Z",
+      "contradictory_bot_comment_created_at": "2026-11-28T16:38:32Z",
+      "bot_comment_url": "https://github.com/lefttosolve2/open-math-agents/pull/31022#issuecomment-7242399240",
+      "comment_seconds_after_merge": 11,
+      "finding": "The later Not merged comment contradicts the actual PR merge event and merge commit. The merge adds the exact submitted proof blob.",
+      "internal_bot_cause_established": false
+    }
   },
   "prior_coverage_checked_upstream_tree": "f9f4d2ee7b118f62d260932b88a220dfd71bb3f1",
   "no_claim_of_first_mathematical_discovery": true
