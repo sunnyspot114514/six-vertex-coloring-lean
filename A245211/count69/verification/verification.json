@@ -87,7 +87,12 @@
     },
     "proof": {
       "created": false,
-      "status": "verified_waiting_for_parent_reduction_to_merge"
+      "status": "verified_waiting_for_parent_reduction_to_merge",
+      "prepared_repository": "sunnyspot114514/open-math-agents",
+      "prepared_branch": "proof/a245211-h3-r1-h2-r1-h1",
+      "head_sha": "bd534ee474a82de11222f51e5aa1b34a327abbbd",
+      "parent_sha": "8e63f49eb9f9116ff40d1b3e71d640c644066d79",
+      "prepared_pr_body": "../submission/h1-pr-body.md"
     }
   },
   "remaining_subgoal": "Squarefree n with odd, non-prime-power prime-factor count at least 75.",
@@ -99,4 +104,3 @@
   },
   "provenance": "Original CI artifact ZIP downloaded and SHA-256 verified; all six files preserved byte-for-byte. Verdict timestamps also extracted from the GitHub Actions job log."
 }
-
