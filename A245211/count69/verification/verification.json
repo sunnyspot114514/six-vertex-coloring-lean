@@ -127,7 +127,21 @@
       "verdict_logged_at": "2026-11-29T14:59:49.6052620Z",
       "prepared_repository": "sunnyspot114514/open-math-agents",
       "prepared_branch": "proof/a245211-count69-shorter",
-      "head_sha": "74bc973d4c64ce977f52b687d684642d8bbfb59d"
+      "head_sha": "bb93801d3af62a87817a850fda2236ab904fc93f",
+      "prepared_base_sha": "d9b85b635f12e0821974482733bbaa4d80af7106",
+      "last_attempt_checked_at": "2026-11-29T22:10:38Z",
+      "last_attempt_pull_request_lookup": [],
+      "submission_client": "GitHub CLI on the user computer via Devspace",
+      "cli_authenticated_account": "sunnyspot114514",
+      "latest_errors": [
+        "Browser comparison: HTTP 502",
+        "gh pr create: GraphQL HTTP 504",
+        "gh api POST /pulls: HTTP 502",
+        "gh api graphql createPullRequest: non-JSON server response"
+      ],
+      "proof_blob_unchanged": "f46fe8e3333e38c6bb2bbed2d31354a51baf9046",
+      "rebased_from_head_sha": "74bc973d4c64ce977f52b687d684642d8bbfb59d",
+      "blocked_reason": "The user-authorized retry reached an authenticated computer-side GitHub CLI, but the creation endpoints returned server errors. The exact source-branch PR lookup remained empty; no pull request was created or upstream verdict obtained."
     }
   },
   "remaining_subgoal": "Squarefree n with odd, non-prime-power prime-factor count at least 75.",

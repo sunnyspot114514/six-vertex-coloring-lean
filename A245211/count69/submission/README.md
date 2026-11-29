@@ -28,9 +28,11 @@ The prepared replacement branch is:
 
 - Repository: `sunnyspot114514/open-math-agents`
 - Branch: [`proof/a245211-count69-shorter`](https://github.com/sunnyspot114514/open-math-agents/tree/proof/a245211-count69-shorter)
-- Head: `74bc973d4c64ce977f52b687d684642d8bbfb59d`
+- Head: `bb93801d3af62a87817a850fda2236ab904fc93f`
 - Exact proof SHA-256: `aa3788d9202c6d8509fc7f9bfced624009303868bacbdbf8b1dc493f6c15b2fe`
 
 **Upstream PR creation is blocked, and no replacement PR has been created.** The GitHub integration returned HTTP 403, and the browser comparison page failed with HTTP 502. The prepared branch remains available; the intended PR is a shorter replacement of the existing proof, with #50426 credited as the first merged proof.
 
 The original branch and `h1-pr-body.md` above are historical records. They should not be reused as a new-proof submission for a target that is already solved. The original proof, original verifier artifacts, and original hashes are not replaced by the shorter candidate. The completed independent checker verdict is recorded in the separate shorter verification record. Its replacement PR fields remain unset; the PR URL, creation time, any upstream checker verdict, and any merge record will be filled only after those events occur.
+
+On 30 November 2026 (Beijing time), the prepared branch was rebased on upstream `d9b85b635f12e0821974482733bbaa4d80af7106` without changing the proof blob. Computer-side GitHub CLI authentication succeeded, but the creation endpoints returned server errors (HTTP 504 / 502). An exact-head lookup was still empty at 2026-11-29T22:10:38Z. The detailed retry record is in [shorter/verification.json](../shorter/verification.json).

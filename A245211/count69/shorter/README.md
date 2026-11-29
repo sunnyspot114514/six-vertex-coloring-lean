@@ -37,6 +37,10 @@ The original proof was never submitted as an upstream PR. **Upstream first-solve
 
 ## Submission record
 
-The verified replacement is prepared on [`sunnyspot114514:proof/a245211-count69-shorter`](https://github.com/sunnyspot114514/open-math-agents/tree/proof/a245211-count69-shorter), head `74bc973d4c64ce977f52b687d684642d8bbfb59d`. The [prepared PR body](PR_BODY.md) is a draft, not a submitted pull request.
+The verified replacement is prepared on [`sunnyspot114514:proof/a245211-count69-shorter`](https://github.com/sunnyspot114514/open-math-agents/tree/proof/a245211-count69-shorter), head `bb93801d3af62a87817a850fda2236ab904fc93f`. The [prepared PR body](PR_BODY.md) is a draft, not a submitted pull request.
 
 The submission attempt was blocked: the GitHub integration returned HTTP 403, and the browser comparison page returned HTTP 502. **The replacement PR number and URL remain unset** in [verification.json](verification.json). The completed independent checker result is recorded there; actual PR creation, upstream checking, and any later merge will be recorded as separate events.
+
+### Retry on 30 November 2026 (Beijing time)
+
+The branch was rebased on upstream commit `d9b85b635f12e0821974482733bbaa4d80af7106`; the comparison contains exactly one modified proof file, still blob `f46fe8e3333e38c6bb2bbed2d31354a51baf9046`. The proof bytes and recorded accepted verdict are unchanged. The computer-side GitHub CLI was connected and authenticated as `sunnyspot114514`, but creation returned HTTP 504 through `gh pr create` and HTTP 502 through the REST API; a direct GraphQL request returned a non-JSON server response. The browser comparison page also returned HTTP 502. The subsequent exact-branch PR lookup remained empty, checked at **2026-11-29 22:10:38 UTC (30 November, 06:10:38 Beijing time)**. No PR number or upstream checker result is claimed.

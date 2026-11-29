@@ -40,7 +40,7 @@
     "pull_request": null,
     "url": null,
     "created_at": null,
-    "head_sha": "74bc973d4c64ce977f52b687d684642d8bbfb59d",
+    "head_sha": "bb93801d3af62a87817a850fda2236ab904fc93f",
     "checker_result": null,
     "checker_run": null,
     "checker_url": null,
@@ -52,7 +52,20 @@
     "prepared_branch": "proof/a245211-count69-shorter",
     "prepared_branch_url": "https://github.com/sunnyspot114514/open-math-agents/tree/proof/a245211-count69-shorter",
     "prepared_pr_body": "PR_BODY.md",
-    "blocked_reason": "GitHub integration returned HTTP 403; the browser comparison page returned HTTP 502 twice. Automatic approval review rejected additional navigation, and no further submission route was attempted. No replacement pull request was created."
+    "blocked_reason": "The user-authorized retry reached an authenticated computer-side GitHub CLI, but the creation endpoints returned server errors. The exact source-branch PR lookup remained empty; no pull request was created or upstream verdict obtained.",
+    "prepared_base_sha": "d9b85b635f12e0821974482733bbaa4d80af7106",
+    "last_attempt_checked_at": "2026-11-29T22:10:38Z",
+    "last_attempt_pull_request_lookup": [],
+    "submission_client": "GitHub CLI on the user computer via Devspace",
+    "cli_authenticated_account": "sunnyspot114514",
+    "latest_errors": [
+      "Browser comparison: HTTP 502",
+      "gh pr create: GraphQL HTTP 504",
+      "gh api POST /pulls: HTTP 502",
+      "gh api graphql createPullRequest: non-JSON server response"
+    ],
+    "proof_blob_unchanged": "f46fe8e3333e38c6bb2bbed2d31354a51baf9046",
+    "rebased_from_head_sha": "74bc973d4c64ce977f52b687d684642d8bbfb59d"
   },
   "original_proof": {
     "path": "A245211/count69/proofs/OeisA245211.conjecture.R2.H3.R1.H2.R1.H1.lean",
