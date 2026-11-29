@@ -11,7 +11,7 @@ This directory provides Lean source for the exact statement
 
 **The statement covers every squarefree integer with exactly 69 distinct prime factors, with no upper bound on n.** The finite check enumerates factor positions after a mathematical reduction.
 
-**Verified by the Lean kernel.** The exact assembled proof and its reduction both received `accepted` from the unmodified upstream checker in [CI run 46168864075](https://github.com/sunnyspot114514/six-vertex-coloring-lean/actions/runs/46168864075), at source commit `208c47fda240af2659e548572dd53886d69f3827`. The H1 verdict was logged on **28 November 2026 at 17:11:23.6258135 UTC** (**29 November at 01:11:23.6258135 Beijing time**). Both axiom reports contain only `propext`, `Classical.choice`, and `Quot.sound`; the original 1800-second per-file limit was retained. [Verification record](verification/verification.json) and all six original CI artifact files are preserved in [verification/](verification/).
+**The original 53,565-byte proof is verified by the Lean kernel.** The exact assembled proof and its reduction both received `accepted` from the unmodified upstream checker in [CI run 46168864075](https://github.com/sunnyspot114514/six-vertex-coloring-lean/actions/runs/46168864075), at source commit `208c47fda240af2659e548572dd53886d69f3827`. The H1 verdict was logged on **28 November 2026 at 17:11:23.6258135 UTC** (**29 November at 01:11:23.6258135 Beijing time**). Both axiom reports contain only `propext`, `Classical.choice`, and `Quot.sound`; the original 1800-second per-file limit was retained. [Verification record](verification/verification.json) and all six original CI artifact files are preserved in [verification/](verification/).
 
 ## Argument and coverage
 
@@ -60,11 +60,32 @@ python3 A245211/count69/audit_count69.py
 python3 A245211/count69/assemble_count69.py
 ```
 
-The [original audit report](audit_count69.json) preserves both computational routes and its historical verification status. Running these scripts does not establish Lean acceptance. The reduction and H1 require separate completed checker verdicts, and upstream registration of the reduction must precede submission of its H1 leaf.
+The [original audit report](audit_count69.json) preserves both computational routes and its historical verification status. Running these scripts does not establish Lean acceptance. The original reduction and H1 have separate completed checker verdicts. Upstream registration of the reduction was completed by the merge of #36556; the exact H1 target was subsequently solved upstream by #50426, as recorded below.
 
 ## Exact file and upstream submission
 
 - Proof: **53,565 bytes**, SHA-256 `5d4dd926cdd80c339af4dc7fc3c70475e997bb600592a3d420b21611154be7f5`.
 - Reduction: **1,413 bytes**, SHA-256 `f604a6f8e3c50212d9e9ceac188613018cc03737a8f9f7af30bb205eb32b91f5`.
 - The [count69 workflow](../../.github/workflows/a245211-count69.yml) reassembles the tracked proof byte-for-byte, applies the original linter, checks both submissions, and uploads the original verdicts and hash manifest.
-- Parent reduction [PR #36556](https://github.com/lefttosolve2/open-math-agents/pull/36556) was opened at **17:05:50 UTC on 28 November** and also passed the independent upstream check at **17:10:11.7985164 UTC**. Its merge is pending; the already-verified H1 proof is ready for submission after that parent is registered on main.
+- Parent reduction [PR #36556](https://github.com/lefttosolve2/open-math-agents/pull/36556) was opened at **17:05:50 UTC on 28 November 2026**, passed the independent upstream check at **17:10:11.7985164 UTC**, and merged at **19:45:18 UTC**. The merge commit is `a5f2b45ce9ab7fc2b1bb9e1476c79e01b18df9a6`; the reduction blob is `66162bd30ab17e9be11f098a6e73d970391315ca`.
+- The original 53,565-byte H1 proof was verified and published in this repository, but **was not submitted as an upstream PR**. Its archived [prepared branch and draft body](submission/README.md) document that preparation, not a completed submission.
+- **PatrikCarvalho's [PR #50426](https://github.com/lefttosolve2/open-math-agents/pull/50426) is the first merged upstream proof of this H1 target.** It was created at **2026-11-29 00:34:39 UTC** and merged at **02:18:53 UTC**, with merge commit `4c26278ec3a1270d1a32b8aed1f48172a290e59c` and proof blob `c9d3d8588c26fbcc3a9873186a8d90961e3721c6`.
+
+### Verification and upstream chronology
+
+| Event | UTC time | Beijing time |
+|---|---|---|
+| Original proof accepted by the unmodified checker in this repository | 2026-11-28 17:11:23.6258135 | 2026-11-29 01:11:23.6258135 |
+| Our parent reduction #36556 merged upstream | 2026-11-28 19:45:18 | 2026-11-29 03:45:18 |
+| PatrikCarvalho opened proof PR #50426 | 2026-11-29 00:34:39 | 2026-11-29 08:34:39 |
+| Proof PR #50426 merged upstream | 2026-11-29 02:18:53 | 2026-11-29 10:18:53 |
+
+These records distinguish a successful proof check from an upstream submission or merge. The original verification remains valid for its recorded bytes; upstream first-solve credit for this H1 leaf belongs to #50426. The remaining H2 is still outside the result proved here.
+
+### Separate shorter replacement candidate
+
+The candidate in [shorter/](shorter/README.md) is intended as a **shorter replacement of the already-solved upstream H1 proof**. It does not reopen or newly solve that target. The upstream length metric, which removes comments and whitespace, gives **21,337 characters**, compared with **30,916** for the proof merged by #50426: a reduction of **9,579 characters (30.98%)**.
+
+The shorter proof simplifies the modular position test to its forced starting residue and cyclic walk, removes the early-rejection machinery and the proofs needed only for that machinery, and removes unused generic lemmas. The finite certificates were rechecked under the new test definition. **[CI run 46275346413](https://github.com/sunnyspot114514/six-vertex-coloring-lean/actions/runs/46275346413) returned `accepted` at 2026-11-29 14:59:49.6052620 UTC**, with only `propext`, `Classical.choice`, and `Quot.sound`.
+
+The verified shorter source and its separate [verification record](shorter/verification.json) are published under `shorter/`. The replacement is prepared on [`proof/a245211-count69-shorter`](https://github.com/sunnyspot114514/open-math-agents/tree/proof/a245211-count69-shorter), head `74bc973d4c64ce977f52b687d684642d8bbfb59d`. **Upstream PR creation is blocked; no replacement PR has been created.** The original 53,565-byte proof, original assembler, and six original CI artifacts retain their original content and hashes.

@@ -72,27 +72,62 @@
   },
   "upstream_submission": {
     "repository": "lefttosolve2/open-math-agents",
-    "status": "parent_check_accepted_waiting_for_merge",
+    "status": "parent_merged_original_proof_not_submitted_target_solved_shorter_verified_submission_blocked",
     "reduction": {
       "pull_request": 36556,
       "url": "https://github.com/lefttosolve2/open-math-agents/pull/36556",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "created_at": "2026-11-28T17:05:50Z",
       "head_sha": "8e63f49eb9f9116ff40d1b3e71d640c644066d79",
       "workflow_run": 46168745540,
       "workflow_job": 141052108011,
       "result": "accepted",
-      "verdict_logged_at": "2026-11-28T17:10:11.7985164Z"
+      "verdict_logged_at": "2026-11-28T17:10:11.7985164Z",
+      "merged_at": "2026-11-28T19:45:18Z",
+      "merge_commit_sha": "a5f2b45ce9ab7fc2b1bb9e1476c79e01b18df9a6",
+      "git_blob": "66162bd30ab17e9be11f098a6e73d970391315ca"
     },
     "proof": {
       "created": false,
-      "status": "verified_waiting_for_parent_reduction_to_merge",
+      "status": "original_verified_proof_not_submitted_as_upstream_pull_request",
       "prepared_repository": "sunnyspot114514/open-math-agents",
       "prepared_branch": "proof/a245211-h3-r1-h2-r1-h1",
       "head_sha": "bd534ee474a82de11222f51e5aa1b34a327abbbd",
       "parent_sha": "8e63f49eb9f9116ff40d1b3e71d640c644066d79",
-      "prepared_pr_body": "../submission/h1-pr-body.md"
+      "prepared_pr_body": "../submission/h1-pr-body.md",
+      "reason": "The exact H1 target was solved upstream by PatrikCarvalho's PR #50426 before this original proof was submitted.",
+      "prepared_pr_body_status": "Historical unsubmitted draft; do not use for the shorter replacement."
+    },
+    "existing_upstream_proof": {
+      "pull_request": 50426,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/50426",
+      "author": "PatrikCarvalho",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-11-29T00:34:39Z",
+      "merged_at": "2026-11-29T02:18:53Z",
+      "head_sha": "a0d7538b4e53d96fb5c15cb2d0d9073ecc0f9ebf",
+      "merge_commit_sha": "4c26278ec3a1270d1a32b8aed1f48172a290e59c",
+      "git_blob": "c9d3d8588c26fbcc3a9873186a8d90961e3721c6",
+      "target": "OeisA245211.conjecture.R2.H3.R1.H2.R1.H1",
+      "role": "First merged upstream proof of this H1 target."
+    },
+    "shorter_replacement": {
+      "status": "submission_blocked",
+      "record": "../shorter/verification.json",
+      "source_commit": "42d7b76d36a0daa5507863947bb01f4e7cfcda85",
+      "workflow_run": 46275346413,
+      "workflow_url": "https://github.com/sunnyspot114514/six-vertex-coloring-lean/actions/runs/46275346413",
+      "pull_request": null,
+      "url": null,
+      "merged": false,
+      "result": "accepted",
+      "workflow_job": 141385229970,
+      "verdict_logged_at": "2026-11-29T14:59:49.6052620Z",
+      "prepared_repository": "sunnyspot114514/open-math-agents",
+      "prepared_branch": "proof/a245211-count69-shorter",
+      "head_sha": "74bc973d4c64ce977f52b687d684642d8bbfb59d"
     }
   },
   "remaining_subgoal": "Squarefree n with odd, non-prime-power prime-factor count at least 75.",
@@ -100,7 +135,10 @@
     "direction_and_original_modular_route": "dot's reported 69-factor computation modulo 5, 7, 11, 13",
     "independent_work": "Independent reproduction, shorter 3, 5, 7, 11 certificate, and Lean formalization assisted by ChatGPT",
     "shared_framework": "Accepted count-65 proof #31022, public R2 lemmas #6390; related cycle reasoning #7273",
-    "no_claim_of_first_mathematical_discovery": true
+    "no_claim_of_first_mathematical_discovery": true,
+    "upstream_first_merged_h1_proof": "PatrikCarvalho, PR #50426, merged 2026-11-29T02:18:53Z",
+    "timestamps_distinguish": "Original proof verification, upstream PR creation, and upstream merge are different events."
   },
-  "provenance": "Original CI artifact ZIP downloaded and SHA-256 verified; all six files preserved byte-for-byte. Verdict timestamps also extracted from the GitHub Actions job log."
+  "provenance": "Original CI artifact ZIP downloaded and SHA-256 verified; all six files preserved byte-for-byte. Verdict timestamps also extracted from the GitHub Actions job log.",
+  "record_scope": "Original 53,565-byte proof and its original reduction verification. The separate shorter candidate is tracked in ../shorter/verification.json."
 }

@@ -2,7 +2,7 @@
 
 本目录把 dot 提供的 69 因子模筛方向推进为一份可供 Lean 检查的完整证明源码。目标覆盖**所有恰有 69 个不同素因子的无平方因子整数，没有对整数 n 设置大小上界**。新的有限证书采用模 3、5、7、11：前两轮仅留下 138 个完整因子位置分配，后两轮全部排除。
 
-**验证状态：69 的完整 Lean 证明及配套归约，均已由未经修改的上游检查器返回 `accepted`。** [验证运行 46168864075](https://github.com/sunnyspot114514/six-vertex-coloring-lean/actions/runs/46168864075)检查源码提交 `208c47fda240af2659e548572dd53886d69f3827`。H1 验收记录时间为 **2026-11-28 17:11:23.6258135 UTC，即北京时间 11 月 29 日 01:11:23.6258135**。公理报告仅含 `propext`、`Classical.choice`、`Quot.sound`，原始每文件 1800 秒上限未改。完整[验证记录](verification/verification.json)、两份原始 verdict、lint 和源码哈希清单已归档在 [verification/](verification/)；六个原始 CI 附件文件均逐字节保留。
+**原始版本的验证状态：53,565 字节的完整 Lean 证明及配套归约，均已由未经修改的上游检查器返回 `accepted`。** [验证运行 46168864075](https://github.com/sunnyspot114514/six-vertex-coloring-lean/actions/runs/46168864075)检查源码提交 `208c47fda240af2659e548572dd53886d69f3827`。H1 验收记录时间为 **2026-11-28 17:11:23.6258135 UTC，即北京时间 11 月 29 日 01:11:23.6258135**。公理报告仅含 `propext`、`Classical.choice`、`Quot.sound`，原始每文件 1800 秒上限未改。完整[验证记录](verification/verification.json)、两份原始 verdict、lint 和源码哈希清单已归档在 [verification/](verification/)；六个原始 CI 附件文件均逐字节保留。
 
 ## 精确目标与剩余范围
 
@@ -167,7 +167,7 @@ python3 A245211/count69/audit_count69.py
 python3 A245211/count69/assemble_count69.py
 ```
 
-这些命令分别执行算术复算和源码组装，不会自动给出 Lean 验收判定。CI 必须对组装后的精确源码完成 Lean 检查、目标匹配和公理审计；归约与 H1 的 verdict 需要分别归档。上游投稿还需要先注册归约，再提交其生成的 H1 叶子。
+这些命令分别执行算术复算和源码组装，不会自动给出 Lean 验收判定。CI 必须对组装后的精确源码完成 Lean 检查、目标匹配和公理审计；归约与 H1 的 verdict 需要分别归档。父归约已随 #36556 合并而注册到上游，随后 H1 叶子由 #50426 合并解决；当前投稿路线是下文所述的较短证明替换。
 
 ## 贡献归属与验证记录
 
@@ -180,6 +180,25 @@ python3 A245211/count69/assemble_count69.py
 - H1 单文件：**53,565 字节**，SHA-256 为 `5d4dd926cdd80c339af4dc7fc3c70475e997bb600592a3d420b21611154be7f5`。
 - 新归约：**1,413 字节**，SHA-256 为 `f604a6f8e3c50212d9e9ceac188613018cc03737a8f9f7af30bb205eb32b91f5`。
 - [count69 工作流](../../.github/workflows/a245211-count69.yml)验证重组结果与跟踪文件逐字节一致，再分别调用原版 lint 与 checker，并保留原始 verdict 和哈希。
-- 父归约 [PR #36556](https://github.com/lefttosolve2/open-math-agents/pull/36556)于 **北京时间 2026-11-29 01:05:50** 提交；上游独立检查在 **01:10:11.7985164** 返回 `accepted`。父归约目前待合并；已验收的完整 H1 证明将在该目标注册到 main 后提交。
+- 父归约 [PR #36556](https://github.com/lefttosolve2/open-math-agents/pull/36556)于 **2026-11-28 17:05:50 UTC** 提交，上游检查在 **17:10:11.7985164 UTC** 返回 `accepted`，并于 **19:45:18 UTC** 实际合并（北京时间 **11 月 29 日 03:45:18**）。合并提交为 `a5f2b45ce9ab7fc2b1bb9e1476c79e01b18df9a6`，归约 blob 为 `66162bd30ab17e9be11f098a6e73d970391315ca`。
+- 原始 53,565 字节 H1 证明已在本仓库验证和发布，但**未作为上游 PR 提交**。[准备好的分支与 PR 正文](submission/README.md)记录的是投稿准备，不能当作已经投稿。
+- **PatrikCarvalho 的 [PR #50426](https://github.com/lefttosolve2/open-math-agents/pull/50426)是该 H1 目标首个合并到上游的证明。** 该 PR 于 **2026-11-29 00:34:39 UTC** 创建，**02:18:53 UTC** 合并，合并提交为 `4c26278ec3a1270d1a32b8aed1f48172a290e59c`，证明 blob 为 `c9d3d8588c26fbcc3a9873186a8d90961e3721c6`。
 
-Python 复算给出上述精确候选，而原始 Lean checker 已独立确认完整全称结论。运行链接、源码散列、原始 verdict 与投稿记录分别保留，便于复核验证与发布的不同阶段。
+### 验证与上游投稿时间线
+
+| 事件 | UTC 时间 | 北京时间 |
+|---|---|---|
+| 本仓库原始证明通过未经修改的检查器 | 2026-11-28 17:11:23.6258135 | 2026-11-29 01:11:23.6258135 |
+| 我们的父归约 #36556 合并到上游 | 2026-11-28 19:45:18 | 2026-11-29 03:45:18 |
+| PatrikCarvalho 创建 H1 证明 PR #50426 | 2026-11-29 00:34:39 | 2026-11-29 08:34:39 |
+| H1 证明 PR #50426 合并到上游 | 2026-11-29 02:18:53 | 2026-11-29 10:18:53 |
+
+这些记录分别说明证明验收、上游投稿和上游合并。原始验收仍对应原始字节和哈希；该 H1 叶子在上游的首个合并证明明确归于 #50426。剩余 H2 不在本次已证明结论的范围内。
+
+### 另存的较短替换候选
+
+[shorter/](shorter/README.zh-CN.md)中的候选拟用于**替换上游已经解决的 H1 证明**。按上游去除注释和空白后的长度规则，已合并版本为 **30,916 字符**，本候选为 **21,337 字符**，减少 **9,579 字符（30.98%）**。
+
+短版把模位置测试简化为强制起始余数和循环检查，删除提前拒绝优化及仅为这些优化服务的可靠性证明，并删除最终定理不使用的通用引理。有限证书已在新的测试定义下重新通过内核计算。**[CI 运行 46275346413](https://github.com/sunnyspot114514/six-vertex-coloring-lean/actions/runs/46275346413)于 2026-11-29 14:59:49.6052620 UTC（北京时间 22:59:49.6052620）返回 `accepted`**，公理仅含 `propext`、`Classical.choice`、`Quot.sound`。
+
+已验证的短版源码及独立[验证记录](shorter/verification.json)发布在 `shorter/`。替换文件已在 [`proof/a245211-count69-shorter`](https://github.com/sunnyspot114514/open-math-agents/tree/proof/a245211-count69-shorter) 分支备好，head 为 `74bc973d4c64ce977f52b687d684642d8bbfb59d`。**上游 PR 创建受阻，目前尚未创建替换 PR。** 原始 53,565 字节证明、原组装脚本和六份原始 CI 附件继续保留原有内容与哈希。

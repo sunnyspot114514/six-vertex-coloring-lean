@@ -1,0 +1,112 @@
+{
+  "record_scope": "Separate shorter replacement candidate; original 53,565-byte proof and its accepted artifacts remain unchanged in ../verification/.",
+  "result": "accepted",
+  "repository": "sunnyspot114514/six-vertex-coloring-lean",
+  "source_commit": "42d7b76d36a0daa5507863947bb01f4e7cfcda85",
+  "workflow_run": 46275346413,
+  "workflow_url": "https://github.com/sunnyspot114514/six-vertex-coloring-lean/actions/runs/46275346413",
+  "workflow_job": 141385229970,
+  "verdict_logged_at": "2026-11-29T14:59:49.6052620Z",
+  "verdict_file": "verification/verdict.json",
+  "observed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "candidate": {
+    "path": "A245211/count69/shorter/proofs/OeisA245211.conjecture.R2.H3.R1.H2.R1.H1.lean",
+    "bytes": 35070,
+    "sha256": "aa3788d9202c6d8509fc7f9bfced624009303868bacbdbf8b1dc493f6c15b2fe",
+    "normalized_length": 21337,
+    "git_blob": "f46fe8e3333e38c6bb2bbed2d31354a51baf9046"
+  },
+  "comparison": {
+    "metric": "Upstream prooflen.py, after removing comments and whitespace",
+    "baseline_pull_request": 50426,
+    "baseline_url": "https://github.com/lefttosolve2/open-math-agents/pull/50426",
+    "baseline_author": "PatrikCarvalho",
+    "baseline_merge_commit": "4c26278ec3a1270d1a32b8aed1f48172a290e59c",
+    "baseline_git_blob": "c9d3d8588c26fbcc3a9873186a8d90961e3721c6",
+    "baseline_normalized_length": 30916,
+    "normalized_characters_removed": 9579,
+    "reduction_percent_rounded": 30.98,
+    "upstream_reference_commit": "d0daacba8afc0706dc50836520fc64e67c11e698"
+  },
+  "upstream_submission": {
+    "repository": "lefttosolve2/open-math-agents",
+    "type": "shorter_replacement",
+    "target": "OeisA245211.conjecture.R2.H3.R1.H2.R1.H1",
+    "status": "submission_blocked",
+    "pull_request": null,
+    "url": null,
+    "created_at": null,
+    "head_sha": "74bc973d4c64ce977f52b687d684642d8bbfb59d",
+    "checker_result": null,
+    "checker_run": null,
+    "checker_url": null,
+    "merged": false,
+    "merged_at": null,
+    "merge_commit_sha": null,
+    "created": false,
+    "prepared_repository": "sunnyspot114514/open-math-agents",
+    "prepared_branch": "proof/a245211-count69-shorter",
+    "prepared_branch_url": "https://github.com/sunnyspot114514/open-math-agents/tree/proof/a245211-count69-shorter",
+    "prepared_pr_body": "PR_BODY.md",
+    "blocked_reason": "GitHub integration returned HTTP 403; the browser comparison page returned HTTP 502 twice. Automatic approval review rejected additional navigation, and no further submission route was attempted. No replacement pull request was created."
+  },
+  "original_proof": {
+    "path": "A245211/count69/proofs/OeisA245211.conjecture.R2.H3.R1.H2.R1.H1.lean",
+    "bytes": 53565,
+    "sha256": "5d4dd926cdd80c339af4dc7fc3c70475e997bb600592a3d420b21611154be7f5",
+    "git_blob": "739e4e979ac07ec3d213e494ff1eb6cd16cee7a3",
+    "original_verification_record": "../verification/verification.json",
+    "workflow_run": 46168864075,
+    "result": "accepted",
+    "submitted_as_upstream_pull_request": false,
+    "preserved_unchanged": true
+  },
+  "scope": {
+    "squarefree": true,
+    "prime_factor_count": 69,
+    "upper_bound_on_n": null,
+    "conclusion": "OeisA245211.a n ≠ n"
+  },
+  "attribution": {
+    "original_direction_and_modular_route": "dot",
+    "first_merged_upstream_h1_proof": "PatrikCarvalho, PR #50426",
+    "replacement": "Shortening of this repository's independent implementation, assisted by ChatGPT",
+    "no_claim_of_new_solution_of_the_already_solved_leaf": true
+  },
+  "job_started_at": "2026-11-29T14:53:56Z",
+  "job_completed_at": "2026-11-29T14:59:54Z",
+  "workflow_updated_at": "2026-11-29T14:59:55Z",
+  "checker_step_started_at": "2026-11-29T14:55:45Z",
+  "checker_step_completed_at": "2026-11-29T14:59:49Z",
+  "lint_file": "verification/lint.json",
+  "source_hashes_file": "verification/source-sha256.json",
+  "length_check_file": "verification/length-check.txt",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "open_math_agents_checker_commit": "d4827fcc0af9b8327e56e1eb335394e1cf6514c6",
+  "checker_unmodified": true,
+  "checker_sha256": "5be840486aef09c208837ce1fb447a4a0039eb55175774cdd7dab81fa34d4ab0",
+  "linter_sha256": "0bb0ee4532ce85e1549f192d048623ccf562af545a140f5f517b61c5444f93f3",
+  "artifact": {
+    "id": 15315828315,
+    "url": "https://github.com/sunnyspot114514/six-vertex-coloring-lean/actions/runs/46275346413/artifacts/15315828315",
+    "zip_sha256": "0f5c148e0358a0481fbf1b6dd7863771e17f67a952a02f2f347efbca32bf4373",
+    "digest_verified": true,
+    "original_files_preserved": [
+      "verification/verdict.json",
+      "verification/lint.json",
+      "verification/source-sha256.json",
+      "verification/length-check.txt"
+    ],
+    "files_sha256": {
+      "verification/verdict.json": "13c88e570dc8aaa82003f02be1a7180ad6a56bd50ff1b3a835e6e2df35728eb6",
+      "verification/lint.json": "cf7cb40e0825157f0bf88ee3d7a714a3b59bc83f02446732a310921c2d657ef0",
+      "verification/source-sha256.json": "c5a2fd47324815477f7ff95c87f4e3a17d83961d9ff25816cb97639e4b6dae1d",
+      "verification/length-check.txt": "bd44201bb000bdee227ee9f2e6aa5acf83be9a6df5751d94655658e6b8c4a519"
+    }
+  },
+  "unset_fields_note": "The replacement PR number, URL, creation time, upstream checker fields, and merge fields remain unset because no replacement PR was created. The independent CI verdict above is accepted."
+}

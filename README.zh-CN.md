@@ -58,7 +58,11 @@ $$
 
 [69 因子结果](A245211/count69/README.zh-CN.md)现已完成完整 Lean 证明：**所有恰有 69 个不同素因子的无平方因子整数都满足 a(n) ≠ n，不设 n 的大小上界**。精确证明文件及配套归约均在[运行 46168864075](https://github.com/sunnyspot114514/six-vertex-coloring-lean/actions/runs/46168864075)中通过原版上游检查器；H1 验收时间为**北京时间 2026-11-29 01:11:23**，公理仅有 `propext`、`Classical.choice`、`Quot.sound`。模 3、5、7、11 的短证书将 138 个完整位置分配筛至 4 个，再归零。
 
-本次沿用 dot 提供的 69 因子方向，先独立复现其模 5、7、11、13 路线 **28,428 → 3,547 → 14 → 0**，再完成短证书及形式化。[完整 Lean 文件](A245211/count69/proofs/OeisA245211.conjecture.R2.H3.R1.H2.R1.H1.lean)和[原始验证附件](A245211/count69/verification/)均已发布。父归约 [PR #36556](https://github.com/lefttosolve2/open-math-agents/pull/36556)已通过上游检查、等待合并；H1 证明已验收，准备在目标注册后提交。剩余奇数、非素数幂的素因子个数下界推进到 **75**，整个 H2 与原猜想仍未解决。
+本次沿用 dot 提供的 69 因子方向，先独立复现其模 5、7、11、13 路线 **28,428 → 3,547 → 14 → 0**，再完成短证书及形式化。[原始 53,565 字节 Lean 文件](A245211/count69/proofs/OeisA245211.conjecture.R2.H3.R1.H2.R1.H1.lean)和[原始验证附件](A245211/count69/verification/)均按原样保留。
+
+**上游实际状态：**我们的父归约 [PR #36556](https://github.com/lefttosolve2/open-math-agents/pull/36556)已于 **2026-11-28 19:45:18 UTC（北京时间 11 月 29 日 03:45:18）**合并。我们的原始 H1 证明已验证并在本仓库发布，但未作为上游 PR 提交。**PatrikCarvalho 的 [PR #50426](https://github.com/lefttosolve2/open-math-agents/pull/50426)是该 H1 目标首个合并到上游的证明：**于 **2026-11-29 00:34:39 UTC** 创建，**02:18:53 UTC** 合并（北京时间分别为 **08:34:39**、**10:18:53**）。本仓库验收、上游投稿和上游合并是不同事件，首个上游已合并证明的归属明确记为 #50426。
+
+另存的[较短证明](A245211/count69/shorter/README.zh-CN.md)现已验证并发布：按上游证明长度规则，从已合并版本的 **30,916** 字符缩短到 **21,337** 字符，约减少 **31.0%**。[独立检查](https://github.com/sunnyspot114514/six-vertex-coloring-lean/actions/runs/46275346413)于 **2026-11-29 14:59:49.6052620 UTC（北京时间 22:59:49.6052620）**返回 **`accepted`**，公理仅含 `propext`、`Classical.choice`、`Quot.sound`。较短替换已在 [fork 分支](https://github.com/sunnyspot114514/open-math-agents/tree/proof/a245211-count69-shorter)备好；**上游 PR 创建受阻，目前尚未创建替换 PR**。原证明与原验收记录分开保留。在本仓库所证明的归约中，剩余奇数、非素数幂的素因子个数下界为 **75**；本工作不主张解决整个剩余 H2 或原猜想。
 
 ### 已有 H2 结果：独立实现与优先权说明
 

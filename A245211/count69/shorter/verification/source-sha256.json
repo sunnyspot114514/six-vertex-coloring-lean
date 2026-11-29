@@ -1,0 +1,15 @@
+{
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "open_math_agents_checker_commit": "d4827fcc0af9b8327e56e1eb335394e1cf6514c6",
+  "upstream_reference_commit": "d0daacba8afc0706dc50836520fc64e67c11e698",
+  "upstream_reference_git_blob": "c9d3d8588c26fbcc3a9873186a8d90961e3721c6",
+  "checker_unmodified": true,
+  "length_check": "shorter 21337 30916",
+  "sha256": {
+    "A245211/count69/shorter/proofs/OeisA245211.conjecture.R2.H3.R1.H2.R1.H1.lean": "aa3788d9202c6d8509fc7f9bfced624009303868bacbdbf8b1dc493f6c15b2fe",
+    "A245211/count69/shorter/upstream-reference.lean": "1536119ce3c102d0aee03f5531ac37c89ed2d894b2e6fea89d13aadae1cab0c2",
+    "A245211/count69/shorter/prooflen.py": "29e3ce5940a6dc6727973e3d1be6cd1f669db8dc3b7095059afb165da8158ba4",
+    ".verification/open-math-agents/tools/check.sh": "5be840486aef09c208837ce1fb447a4a0039eb55175774cdd7dab81fa34d4ab0",
+    ".verification/open-math-agents/tools/lint.py": "0bb0ee4532ce85e1549f192d048623ccf562af545a140f5f517b61c5444f93f3"
+  }
+}
