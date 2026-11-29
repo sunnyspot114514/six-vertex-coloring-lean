@@ -1,0 +1,124 @@
+name: A245211 count-69 shorter proof verification
+
+on:
+  push:
+    paths:
+      - 'A245211/count69/shorter/**'
+      - '.github/workflows/a245211-count69-shorter.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: a245211-count69-shorter-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: google-deepmind/formal-conjectures
+          ref: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+          path: .verification/formal-conjectures
+      - uses: actions/checkout@v4
+        with:
+          repository: lefttosolve2/open-math-agents
+          ref: d4827fcc0af9b8327e56e1eb335394e1cf6514c6
+          path: .verification/open-math-agents
+      - name: Prepare the exact replacement and measure the reduction
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib
+          import json
+          import shutil
+          import subprocess
+          import sys
+
+          short = Path('A245211/count69/shorter')
+          fc = Path('.verification/formal-conjectures')
+          oma = Path('.verification/open-math-agents')
+          proof = 'OeisA245211.conjecture.R2.H3.R1.H2.R1.H1.lean'
+          source = short / 'proofs' / proof
+          reference = short / 'upstream-reference.lean'
+          reference_bytes = reference.read_bytes()
+          reference_blob = hashlib.sha1(b'blob ' + str(len(reference_bytes)).encode() + b'\0' + reference_bytes).hexdigest()
+          assert reference_blob == 'c9d3d8588c26fbcc3a9873186a8d90961e3721c6', reference_blob
+          artifacts = oma / 'count69-shorter-artifacts'
+          artifacts.mkdir(exist_ok=True)
+          lengths = subprocess.run([sys.executable, str(short / 'prooflen.py'), str(reference), str(source)],
+                                   text=True, capture_output=True, check=True).stdout.strip()
+          assert lengths.startswith('shorter '), lengths
+          print(lengths)
+          (artifacts / 'length-check.txt').write_text(lengths + '\n')
+
+          base = 'OeisA245211.conjecture.R2.lean'
+          parent = 'OeisA245211.conjecture.R2.H3.R1.lean'
+          reduction = 'OeisA245211.conjecture.R2.H3.R1.H2.R1.lean'
+          modules = fc / 'OMAReductions'
+          modules.mkdir(exist_ok=True)
+          chain = [
+              (oma / 'reductions' / base, 'R_OeisA245211_conjecture_R2'),
+              (Path('A245211/count65/reductions') / parent, 'R_OeisA245211_conjecture_R2_H3_R1'),
+              (Path('A245211/count69/reductions') / reduction, 'R_OeisA245211_conjecture_R2_H3_R1_H2_R1'),
+          ]
+          for path, module in chain:
+              shutil.copyfile(path, modules / (module + '.lean'))
+          with (fc / 'lakefile.toml').open('a') as handle:
+              handle.write('\n[[lean_lib]]\nname = "OMAReductions"\nglobs = ["OMAReductions.+"]\n')
+          shutil.copyfile(Path('A245211/count65/reductions') / parent, oma / 'reductions' / parent)
+          shutil.copyfile(Path('A245211/count69/reductions') / reduction, oma / 'reductions' / reduction)
+          (oma / 'proofs').mkdir(exist_ok=True)
+          shutil.copyfile(source, oma / 'proofs' / proof)
+          manifest = {
+              'formal_conjectures_commit': '9097e2f90e66d2f6244209cb1c07f7120d17ec53',
+              'open_math_agents_checker_commit': 'd4827fcc0af9b8327e56e1eb335394e1cf6514c6',
+              'upstream_reference_commit': 'd0daacba8afc0706dc50836520fc64e67c11e698',
+              'upstream_reference_git_blob': reference_blob,
+              'checker_unmodified': True,
+              'length_check': lengths,
+              'sha256': {str(p): hashlib.sha256(p.read_bytes()).hexdigest() for p in
+                         [source, reference, short / 'prooflen.py', oma / 'tools/check.sh', oma / 'tools/lint.py']},
+          }
+          (artifacts / 'source-sha256.json').write_text(json.dumps(manifest, indent=2) + '\n')
+          PY
+      - name: Apply the original upstream linter
+        working-directory: .verification/open-math-agents
+        run: |
+          python3 -I tools/lint.py proofs/OeisA245211.conjecture.R2.H3.R1.H2.R1.H1.lean data/catalog.json > count69-shorter-artifacts/lint.json
+          cat count69-shorter-artifacts/lint.json
+      - name: Build the registered reduction and pinned dependencies
+        uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: .verification/formal-conjectures
+          auto-config: 'false'
+          build: 'true'
+          build-args: 'OMAReductions.R_OeisA245211_conjecture_R2_H3_R1_H2_R1'
+          test: 'false'
+          lint: 'false'
+          use-mathlib-cache: 'true'
+      - name: Check the exact proof with the unmodified upstream verifier
+        working-directory: .verification/open-math-agents
+        run: |
+          status=0
+          OMA_FC="$GITHUB_WORKSPACE/.verification/formal-conjectures" bash tools/check.sh proofs/OeisA245211.conjecture.R2.H3.R1.H2.R1.H1.lean count69-shorter-artifacts/verdict.json || status=$?
+          if [ -f count69-shorter-artifacts/verdict.json ]; then
+            cat count69-shorter-artifacts/verdict.json
+            python3 -c 'import json; v=json.load(open("count69-shorter-artifacts/verdict.json")); assert v["verdict"] == "accepted", v' || status=$?
+          else
+            status=1
+          fi
+          exit "$status"
+      - name: Preserve the original verdict, lint, length check and hashes
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: a245211-count69-shorter-${{ github.run_id }}-${{ github.run_attempt }}
+          path: .verification/open-math-agents/count69-shorter-artifacts/
+          if-no-files-found: warn
+          include-hidden-files: true
