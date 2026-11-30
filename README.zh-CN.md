@@ -62,7 +62,7 @@ $$
 
 **上游实际状态：**我们的父归约 [PR #36556](https://github.com/lefttosolve2/open-math-agents/pull/36556)已于 **2026-11-28 19:45:18 UTC（北京时间 11 月 29 日 03:45:18）**合并。我们的原始 H1 证明已验证并在本仓库发布，但未作为上游 PR 提交。**PatrikCarvalho 的 [PR #50426](https://github.com/lefttosolve2/open-math-agents/pull/50426)是该 H1 目标首个合并到上游的证明：**于 **2026-11-29 00:34:39 UTC** 创建，**02:18:53 UTC** 合并（北京时间分别为 **08:34:39**、**10:18:53**）。本仓库验收、上游投稿和上游合并是不同事件，首个上游已合并证明的归属明确记为 #50426。
 
-另存的[较短证明](A245211/count69/shorter/README.zh-CN.md)现已验证并发布：按上游证明长度规则，从已合并版本的 **30,916** 字符缩短到 **21,337** 字符，约减少 **31.0%**。[独立检查](https://github.com/sunnyspot114514/six-vertex-coloring-lean/actions/runs/46275346413)于 **2026-11-29 14:59:49.6052620 UTC（北京时间 22:59:49.6052620）**返回 **`accepted`**，公理仅含 `propext`、`Classical.choice`、`Quot.sound`。较短替换已在 [fork 分支](https://github.com/sunnyspot114514/open-math-agents/tree/proof/a245211-count69-shorter)备好；**上游 PR 创建受阻，目前尚未创建替换 PR**。原证明与原验收记录分开保留。在本仓库所证明的归约中，剩余奇数、非素数幂的素因子个数下界为 **75**；本工作不主张解决整个剩余 H2 或原猜想。
+另存的[较短证明](A245211/count69/shorter/README.zh-CN.md)现已验证并发布：按上游证明长度规则，从已合并版本的 **30,916** 字符缩短到 **21,337** 字符，约减少 **31.0%**。[独立检查](https://github.com/sunnyspot114514/six-vertex-coloring-lean/actions/runs/46275346413)于 **2026-11-29 14:59:49.6052620 UTC（北京时间 22:59:49.6052620）**返回 **`accepted`**，公理仅含 `propext`、`Classical.choice`、`Quot.sound`。**已于 2026-11-30 06:37:14 UTC（北京时间 14:37:14）提交为 [PR #141364](https://github.com/lefttosolve2/open-math-agents/pull/141364)。PR 当前为 open，[上游检查](https://github.com/lefttosolve2/open-math-agents/actions/runs/46367638582)正在运行，尚未合并。** 此前独立 CI 的验收与本次正在运行的上游检查分别记录。原证明与原验收记录分开保留。在本仓库所证明的归约中，剩余奇数、非素数幂的素因子个数下界为 **75**；本工作不主张解决整个剩余 H2 或原猜想。
 
 ### 已有 H2 结果：独立实现与优先权说明
 

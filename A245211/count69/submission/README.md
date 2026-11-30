@@ -24,15 +24,17 @@ The new candidate is stored separately in [shorter/](../shorter/README.md), with
 
 **The shorter proof is verified and published.** [Its dedicated checker run 46275346413](https://github.com/sunnyspot114514/six-vertex-coloring-lean/actions/runs/46275346413), job `141385229970`, returned `accepted` at **2026-11-29 14:59:49.6052620 UTC**. The axiom audit contains only `propext`, `Classical.choice`, and `Quot.sound`. The original CI files are preserved separately in [shorter/verification/](../shorter/verification/).
 
-The prepared replacement branch is:
+The replacement was submitted from this branch:
 
 - Repository: `sunnyspot114514/open-math-agents`
 - Branch: [`proof/a245211-count69-shorter`](https://github.com/sunnyspot114514/open-math-agents/tree/proof/a245211-count69-shorter)
 - Head: `bb93801d3af62a87817a850fda2236ab904fc93f`
 - Exact proof SHA-256: `aa3788d9202c6d8509fc7f9bfced624009303868bacbdbf8b1dc493f6c15b2fe`
 
-**Upstream PR creation is blocked, and no replacement PR has been created.** The GitHub integration returned HTTP 403, and the browser comparison page failed with HTTP 502. The prepared branch remains available; the intended PR is a shorter replacement of the existing proof, with #50426 credited as the first merged proof.
+**Submitted as [PR #141364](https://github.com/lefttosolve2/open-math-agents/pull/141364) at 2026-11-30 06:37:14 UTC (14:37:14 Beijing time). The PR is open, its [upstream check](https://github.com/lefttosolve2/open-math-agents/actions/runs/46367638582) is in progress, and it has not merged.** The earlier independent accepted verdict is separate from the running upstream check. The PR was created by `sunnyspot114514` using the computer-side GitHub CLI through Devspace. It targets `main` and changes exactly one proof file. The [shorter PR body](../shorter/PR_BODY.md) is the submitted body; #50426 remains credited as the first merged proof.
 
-The original branch and `h1-pr-body.md` above are historical records. They should not be reused as a new-proof submission for a target that is already solved. The original proof, original verifier artifacts, and original hashes are not replaced by the shorter candidate. The completed independent checker verdict is recorded in the separate shorter verification record. Its replacement PR fields remain unset; the PR URL, creation time, any upstream checker verdict, and any merge record will be filled only after those events occur.
+The earlier attempt on **29 November 2026 (UTC)** was blocked by HTTP 403 from the GitHub integration and HTTP 502 from the browser comparison page. These are historical errors from before the successful creation of #141364.
 
-On 30 November 2026 (Beijing time), the prepared branch was rebased on upstream `d9b85b635f12e0821974482733bbaa4d80af7106` without changing the proof blob. Computer-side GitHub CLI authentication succeeded, but the creation endpoints returned server errors (HTTP 504 / 502). An exact-head lookup was still empty at 2026-11-29T22:10:38Z. The detailed retry record is in [shorter/verification.json](../shorter/verification.json).
+The original branch and `h1-pr-body.md` above are historical records. They should not be reused as a new-proof submission for a target that is already solved. The original proof, original verifier artifacts, and original hashes are not replaced by the shorter candidate. The completed independent checker verdict is recorded in the separate shorter verification record. The replacement PR number, URL, creation time, and running upstream check are now recorded. The upstream checker verdict and merge fields remain unset until those events occur; the independent acceptance is not an upstream verdict.
+
+On 30 November 2026 (Beijing time), the prepared branch was rebased on upstream `d9b85b635f12e0821974482733bbaa4d80af7106` without changing the proof blob. Computer-side GitHub CLI authentication succeeded, but the creation endpoints returned server errors (HTTP 504 / 502). At **2026-11-29 22:10:38 UTC (30 November, 06:10:38 Beijing time)**, an exact-head lookup was still empty. That was the state at the earlier failed attempt, before #141364 was created. The detailed retry record is in [shorter/verification.json](../shorter/verification.json).

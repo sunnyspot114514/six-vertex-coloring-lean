@@ -1,0 +1,34 @@
+{
+  "kind": "pull_request_creation_receipt",
+  "repository": "lefttosolve2/open-math-agents",
+  "pull_request": 141364,
+  "url": "https://github.com/lefttosolve2/open-math-agents/pull/141364",
+  "created_at": "2026-11-30T06:37:14Z",
+  "created_at_beijing": "2026-11-30T14:37:14+08:00",
+  "author": "sunnyspot114514",
+  "submission_client": "GitHub CLI on the user computer via Devspace",
+  "head_repository": "sunnyspot114514/open-math-agents",
+  "head_branch": "proof/a245211-count69-shorter",
+  "head_sha": "bb93801d3af62a87817a850fda2236ab904fc93f",
+  "base_repository": "lefttosolve2/open-math-agents",
+  "base_branch": "main",
+  "base_sha_at_creation": "ad7c6966478b4555513f90403f491d7504589b59",
+  "maintainer_can_modify": false,
+  "changed_files": [
+    {
+      "path": "proofs/OeisA245211.conjecture.R2.H3.R1.H2.R1.H1.lean",
+      "status": "modified",
+      "git_blob": "f46fe8e3333e38c6bb2bbed2d31354a51baf9046"
+    }
+  ],
+  "verified_candidate": {
+    "bytes": 35070,
+    "sha256": "aa3788d9202c6d8509fc7f9bfced624009303868bacbdbf8b1dc493f6c15b2fe",
+    "git_blob": "f46fe8e3333e38c6bb2bbed2d31354a51baf9046",
+    "independent_verification_run": 46275346413,
+    "result": "accepted"
+  },
+  "upstream_check_run": 46367638582,
+  "upstream_check_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46367638582",
+  "note": "This receipt records actual PR creation, not an upstream acceptance or merge."
+}

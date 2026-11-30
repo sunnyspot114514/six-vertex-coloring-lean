@@ -36,36 +36,50 @@
     "repository": "lefttosolve2/open-math-agents",
     "type": "shorter_replacement",
     "target": "OeisA245211.conjecture.R2.H3.R1.H2.R1.H1",
-    "status": "submission_blocked",
-    "pull_request": null,
-    "url": null,
-    "created_at": null,
+    "status": "submitted",
+    "pull_request": 141364,
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/141364",
+    "created_at": "2026-11-30T06:37:14Z",
     "head_sha": "bb93801d3af62a87817a850fda2236ab904fc93f",
     "checker_result": null,
-    "checker_run": null,
-    "checker_url": null,
+    "checker_run": 46367638582,
+    "checker_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46367638582",
     "merged": false,
     "merged_at": null,
     "merge_commit_sha": null,
-    "created": false,
+    "created": true,
     "prepared_repository": "sunnyspot114514/open-math-agents",
     "prepared_branch": "proof/a245211-count69-shorter",
     "prepared_branch_url": "https://github.com/sunnyspot114514/open-math-agents/tree/proof/a245211-count69-shorter",
-    "prepared_pr_body": "PR_BODY.md",
-    "blocked_reason": "The user-authorized retry reached an authenticated computer-side GitHub CLI, but the creation endpoints returned server errors. The exact source-branch PR lookup remained empty; no pull request was created or upstream verdict obtained.",
     "prepared_base_sha": "d9b85b635f12e0821974482733bbaa4d80af7106",
-    "last_attempt_checked_at": "2026-11-29T22:10:38Z",
-    "last_attempt_pull_request_lookup": [],
     "submission_client": "GitHub CLI on the user computer via Devspace",
     "cli_authenticated_account": "sunnyspot114514",
-    "latest_errors": [
-      "Browser comparison: HTTP 502",
-      "gh pr create: GraphQL HTTP 504",
-      "gh api POST /pulls: HTTP 502",
-      "gh api graphql createPullRequest: non-JSON server response"
-    ],
     "proof_blob_unchanged": "f46fe8e3333e38c6bb2bbed2d31354a51baf9046",
-    "rebased_from_head_sha": "74bc973d4c64ce977f52b687d684642d8bbfb59d"
+    "rebased_from_head_sha": "74bc973d4c64ce977f52b687d684642d8bbfb59d",
+    "historical_submission_attempts": [
+      {
+        "blocked_reason": "The user-authorized retry reached an authenticated computer-side GitHub CLI, but the creation endpoints returned server errors. The exact source-branch PR lookup remained empty; no pull request was created or upstream verdict obtained.",
+        "last_attempt_checked_at": "2026-11-29T22:10:38Z",
+        "last_attempt_pull_request_lookup": [],
+        "latest_errors": [
+          "Browser comparison: HTTP 502",
+          "gh pr create: GraphQL HTTP 504",
+          "gh api POST /pulls: HTTP 502",
+          "gh api graphql createPullRequest: non-JSON server response"
+        ],
+        "status_at_that_time": "no_pull_request_created"
+      }
+    ],
+    "state": "open",
+    "author": "sunnyspot114514",
+    "base": "main",
+    "changed_files": 1,
+    "proof_blob": "f46fe8e3333e38c6bb2bbed2d31354a51baf9046",
+    "mergeable": true,
+    "checker_status": "in_progress",
+    "checker_job": 141676931344,
+    "creation_receipt": "upstream-pr-created.json",
+    "submitted_pr_body": "PR_BODY.md"
   },
   "original_proof": {
     "path": "A245211/count69/proofs/OeisA245211.conjecture.R2.H3.R1.H2.R1.H1.lean",
@@ -121,5 +135,5 @@
       "verification/length-check.txt": "bd44201bb000bdee227ee9f2e6aa5acf83be9a6df5751d94655658e6b8c4a519"
     }
   },
-  "unset_fields_note": "The replacement PR number, URL, creation time, upstream checker fields, and merge fields remain unset because no replacement PR was created. The independent CI verdict above is accepted."
+  "unset_fields_note": "PR #141364 is open and its upstream check is in progress. The upstream checker result and merge fields remain unset until those events occur. The independent CI verdict above remains accepted and is not an upstream verdict."
 }
